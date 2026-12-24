@@ -30,10 +30,16 @@ You need a 1ClickOps account with a connected server. The first 14 days are free
 
 Both ask you to sign in to 1ClickOps. Then choose the workspace, and choose **Everything your role in that workspace allows** or **Only look**.
 
+**Claude Code** (2.1.275 or later), without a key. Type this, then `/mcp`, and sign in:
+
+```
+/plugin install 1clickops --marketplace 1clickops/mcp
+```
+
 **Apps that take a key:** in 1ClickOps open **Workspace**, then **AI apps (MCP)**, and press **Connect an app**. It shows the lines for your app with your key already in them. They look like this:
 
 <details>
-<summary>Claude Code</summary>
+<summary>Claude Code, with a key</summary>
 
 ```sh
 claude mcp add --transport http 1clickops https://www.1clickops.com/api/mcp --header "Authorization: Bearer YOUR_KEY"

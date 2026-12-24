@@ -1,0 +1,13 @@
+{
+  "name": "1clickops",
+  "owner": { "name": "1ClickOps", "email": "support@1clickops.com" },
+  "description": "Run apps on your own servers from Claude Code.",
+  "plugins": [
+    {
+      "name": "1clickops",
+      "source": "./",
+      "description": "Deploy and run apps on your own servers: ready-made apps, Git code, databases, backups and logs. Needs a 1ClickOps account.",
+      "homepage": "https://www.1clickops.com/docs/connect-an-ai-app"
+    }
+  ]
+}
