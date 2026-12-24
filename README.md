@@ -15,7 +15,7 @@ It speaks MCP over Streamable HTTP. It is in the official [MCP Registry](https:/
 - "Is my shop all right? Show me what happened last night."
 - "Install Uptime Kuma on my second server."
 - "Deploy this repository, and give it a PostgreSQL database."
-- "Back up everything, then update n8n."
+- "Back up n8n, then update it."
 - "The last version is broken. Go back to the one before."
 
 There are 103 tools: servers, deploys, staging, databases, backups, domains, health, logs and alerts. The full list is in [TOOLS.md](TOOLS.md).
