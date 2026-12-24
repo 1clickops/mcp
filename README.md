@@ -36,6 +36,12 @@ Both ask you to sign in to 1ClickOps. Then choose the workspace, and choose **Ev
 /plugin install 1clickops --marketplace 1clickops/mcp
 ```
 
+**Gemini CLI**, without a key. Type this in your terminal, then `/mcp auth 1clickops` in Gemini CLI, and sign in:
+
+```sh
+gemini extensions install https://github.com/1clickops/mcp
+```
+
 **Apps that take a key:** in 1ClickOps open **Workspace**, then **AI apps (MCP)**, and press **Connect an app**. It shows the lines for your app with your key already in them. They look like this:
 
 <details>

@@ -1,0 +1,11 @@
+{
+  "name": "1clickops",
+  "version": "1.0.0",
+  "description": "Deploy and run apps on your own servers: ready-made apps, Git code, databases, backups and logs. Needs a 1ClickOps account.",
+  "mcpServers": {
+    "1clickops": {
+      "type": "http",
+      "url": "https://www.1clickops.com/api/mcp"
+    }
+  }
+}
