@@ -24,7 +24,11 @@ There are 103 tools: servers, deploys, staging, databases, backups, domains, hea
 
 You need a 1ClickOps account with a connected server. The first 14 days are free and need no card.
 
-**ChatGPT, claude.ai and other apps that ask for an address:** add a connector with the address above. Sign in when it asks, choose the workspace, and choose **Everything your role in that workspace allows** or **Only look**.
+**Claude:** [open the form with our address already filled in](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=1ClickOps&connectorUrl=https%3A%2F%2Fwww.1clickops.com%2Fapi%2Fmcp), check it and add it.
+
+**ChatGPT and other apps that ask for an address:** add a connector with the address above.
+
+Both ask you to sign in to 1ClickOps. Then choose the workspace, and choose **Everything your role in that workspace allows** or **Only look**.
 
 **Apps that take a key:** in 1ClickOps open **Workspace**, then **AI apps (MCP)**, and press **Connect an app**. It shows the lines for your app with your key already in them. They look like this:
 
