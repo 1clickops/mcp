@@ -114,8 +114,9 @@ A key is like a password. Don't put it in a file you share.
 ## What it can and cannot do
 
 - It can do no more than your own role allows. The role is checked again on every action.
-- An **Only look** connection is given only the tools that read.
-- It never shows secrets saved in 1ClickOps, and it cannot manage API keys, billing or members.
+- An **Only look** connection is given only the tools that read. Every other call is refused.
+- It never shows the passwords and secrets saved in 1ClickOps, and it cannot manage API keys, billing or members. With full access it can run a command inside an app, though, and such a command can print that app's own settings.
+- Reading an app's logs also needs full access.
 - Most actions that delete, replace or could lock you out need the exact name of the app or server. A few, such as stopping an app or running a command in it, do not, so read what the app plans before you agree.
 - Each connection makes at most 30 changes an hour.
 - Every action is recorded: who, through which connection, what, and how it ended.
