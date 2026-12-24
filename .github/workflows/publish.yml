@@ -1,0 +1,33 @@
+name: Publish to the MCP Registry
+
+# GitHub itself proves to the registry that this project belongs to 1ClickOps, so there is no key to keep.
+# Raise "version" in server.json first: a version can be published only once.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.41
+    steps:
+      - uses: actions/checkout@v5
+      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+      - name: Download and verify mcp-publisher
+        run: |
+          set -euo pipefail
+          a=mcp-publisher_linux_amd64.tar.gz
+          b="https://github.com/modelcontextprotocol/registry/releases/download/$MCP_PUBLISHER_VERSION"
+          curl -fsSLo "$a" "$b/$a"; curl -fsSLo "$a.sigstore.json" "$b/$a.sigstore.json"
+          cosign verify-blob --bundle "$a.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/$MCP_PUBLISHER_VERSION" \
+            --certificate-oidc-issuer https://token.actions.githubusercontent.com "$a"
+          tar xzf "$a" mcp-publisher
+      - run: ./mcp-publisher validate
+      - run: ./mcp-publisher login github-oidc
+      - run: ./mcp-publisher publish

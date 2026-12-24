@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.1clickops/1clickops",
+  "title": "1ClickOps",
+  "description": "Deploy and run apps on your own servers: ready-made apps, Git code, databases, backups and logs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.1clickops.com/docs/connect-an-ai-app",
+  "icons": [
+    {
+      "src": "https://www.1clickops.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.1clickops.com/api/mcp"
+    }
+  ]
+}
