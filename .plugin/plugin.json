@@ -1,0 +1,9 @@
+{
+  "name": "1clickops",
+  "version": "1.0.0",
+  "description": "Deploy and run apps on your own servers: ready-made apps, Git code, databases, backups and logs. Needs a 1ClickOps account.",
+  "author": { "name": "1ClickOps", "url": "https://www.1clickops.com" },
+  "homepage": "https://www.1clickops.com/docs/connect-an-ai-app",
+  "repository": "https://github.com/1clickops/mcp",
+  "keywords": ["mcp", "self-hosting", "deployment", "devops", "docker", "server", "backups"]
+}
