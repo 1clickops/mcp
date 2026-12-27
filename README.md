@@ -138,6 +138,6 @@ More in the [help page](https://www.1clickops.com/docs/connect-an-ai-app) and in
 
 ## About this project
 
-This project holds the instructions and the registry entry. The service itself is hosted by us and is not open source. Plans start at $5 a month for each server, plus the server you rent.
+This project holds the instructions and the registry entry. You may use what is in this project under the [MIT licence](LICENSE), except our name and logo. The service itself is hosted by us and is not open source. Plans start at $5 a month for each server, plus the server you rent.
 
 Something wrong or missing? Open an issue here, or write to support@1clickops.com.
