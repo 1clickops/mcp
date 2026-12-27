@@ -1,5 +1,7 @@
 # 1ClickOps for AI apps (MCP)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-1clickops-mcp-9f8f7cf4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-1clickops-mcp-9f8f7cf4)
+
 Let Claude, ChatGPT, Cursor or another AI app put apps online and look after them, on servers you rent yourself.
 
 [1ClickOps](https://www.1clickops.com) installs and runs apps on your own server: 188 ready-made ones such as WordPress, n8n and Nextcloud, or your own code from Git. This is its address for AI apps:
